@@ -1,0 +1,11 @@
+# Visual Studio generated directories
+.vs/
+out/
+
+# Exclude libraries' files
+#src/*/lib/*/*
+
+# Exclude all server files, except those explicitly listed below
+svr/*
+!svr/store/
+!svr/server.cfg

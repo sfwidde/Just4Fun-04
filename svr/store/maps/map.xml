@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="ASCII"?>
+<itemlist>
+	<!-- Mansion door -->
+	<item model="2520" name="MAN_DOOROPEN">
+		<position x="-378.5" y="-554.0" z="21.95"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>
+
+	<!-- Coronel's yacht -->
+	<item model="2590" name="YT_MAIN_BODY">
+		<position x="-375.49" y="-1322.31" z="9.8"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>
+	<item model="2586" name="YT_MAIN_BODY2">
+		<position x="-375.49" y="-1322.31" z="9.8"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>
+	<item model="2588" name="YT_DOORS14">
+		<position x="-375.49" y="-1322.31" z="9.8"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>
+	<item model="2592" name="YT_TMP_BOAT">
+		<position x="-375.49" y="-1322.31" z="9.8"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>
+	<!--<item model="2585" name="LODMAIN_BODY">
+		<position x="-375.49" y="-1322.31" z="9.8"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>-->
+	<item model="2587" name="YT_GANGPLNK_TMP">
+		<position x="-375.49" y="-1322.31" z="9.8"/>
+		<rotation format="axisangle" x="0.0" y="0.0" z="0.0" angle="1.0"/>
+	</item>
+</itemlist>
